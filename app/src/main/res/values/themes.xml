@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.Securambu" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="android:editTextColor">#212121</item>
+        <item name="android:textColorHint">#757575</item>
+    </style>
+
+    <style name="Theme.Securambu" parent="Base.Theme.Securambu" />
+</resources>
